@@ -3,7 +3,7 @@
 <br><br>
 <p align="center">
   <!-- Substitua o link abaixo pelo screenshot do seu aplicativo no Android -->
-  <img width="320" alt="monitor_snr_android_tela" src="" />
+  <img width="320" alt="monitor_snr_android_tela" src="https://github.com/user-attachments/assets/bca5be7f-4809-405e-b92f-bb8589ddd152" />
   </p>
 
 ## Sobre o Aplicativo
