@@ -1,4 +1,4 @@
-<h1 align="center">SNR Monitor Wi-Fi (Android)</h1>
+<h1 align="center">SNR Monitor Wi-Fi (Android - root)</h1>
 
 <br><br>
 <p align="center">
