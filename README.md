@@ -8,7 +8,7 @@
 
 ## Sobre o Aplicativo
 
-Aplicativo Android independente (APK nativo com interface gráfica) desenvolvido para monitorar em tempo real o **SNR (Signal-to-Noise Ratio)** e as métricas avançadas de uma conexão Wi-Fi diretamente no celular, sem depender do Termux (como meu script https://github.com/alexandrecleite/snr ) instalado.
+Aplicativo Android independente (APK nativo com interface gráfica) desenvolvido para monitorar em tempo real o **SNR (Signal-to-Noise Ratio)** e as métricas avançadas de uma conexão Wi-Fi diretamente no celular, sem depender do Termux instalado. (como meu script https://github.com/alexandrecleite/snr )
 
 O aplicativo requer **acesso Root** para consultar diretamente o driver da interface de rede sem fio através do utilitário `iw` e suas bibliotecas (`libnl-3.so` / `libnl-genl-3.so`), já embutidos dentro do próprio APK.
 
