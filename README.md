@@ -29,7 +29,8 @@ O aplicativo requer **acesso Root** para consultar diretamente o driver da inter
   * **Ações Rápidas:** Botões para **Pausar/Retomar** a leitura, **Limpar** o gráfico/histórico e **Salvar CSV**.
 * **Exportação de Logs (`.csv`):** Salva todo o histórico da sessão em `Download/SNR_Log_AAAAMMDD_HHMMSS.csv` com data, hora e todas as métricas capturadas para análise posterior.
 
-<br><br><br>
+<br><br>
+<h1 align="center">SNR</h1>
 
 <p align="center">
   <img width="350" alt="Grafico_SNR" src="https://github.com/user-attachments/assets/74a76820-62d8-49b7-8668-3701273dd48e" />
