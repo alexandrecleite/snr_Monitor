@@ -169,4 +169,4 @@ O SNR serve para determinar a **qualidade real e a estabilidade** da sua conexã
 2. Abra o **Monitor SNR Wi-Fi** e conceda a permissão de **Superusuário (Root)** quando solicitada pelo Magisk / KernelSU (caso negada, o aplicativo exibirá um alerta solicitando a permissão).
 3. Mantenha o Wi-Fi conectado para acompanhar o gráfico em tempo real, toque no menu **`☰`** para configurar interface, intervalo, alerta ou idioma, ou utilize o botão **SALVAR CSV** para exportar os dados coletados para a pasta `Download`.
 
-[↑ Back to top](#top)
+[↑ Voltar ao Início](#top)
