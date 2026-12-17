@@ -90,9 +90,9 @@ SNR determines the **actual quality and stability** of your connection, making i
 <br>
 
 <p align="center">
-  <img width="260" height="578" alt="3 - Tela Principal" src="https://github.com/user-attachments/assets/a020eeed-3453-4ac3-8ca6-38e7ef575d45" />
-  <img width="260" height="578" alt="2 - Menu Hamburger" src="https://github.com/user-attachments/assets/26117b1a-3890-453f-88ec-1ab08b5e6199" />
-  <img width="260" height="578" alt="1 - Submenu de Idiomas" src="https://github.com/user-attachments/assets/f0aa4e9c-f6ba-480d-8a92-8c441e7ef264" />
+  <img width="260" height="578" alt="3 - Tela Principal" src="https://github.com/user-attachments/assets/6c3c1869-5f98-4cc5-bcba-38c4033eed43" />
+  <img width="260" height="578" alt="2 - Menu Hamburger" src="https://github.com/user-attachments/assets/90157108-8d25-4524-af66-b68a6ade74ac" />
+  <img width="260" height="578" alt="1 - Submenu de Idiomas" src="https://github.com/user-attachments/assets/ee24f25b-c945-49b1-b575-bbb272a6ee23" />
 </p>
 
 ## Sobre o Aplicativo
