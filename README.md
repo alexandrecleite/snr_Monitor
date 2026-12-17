@@ -11,9 +11,9 @@
 
 <p align="center">
   <!-- Replace the links below with your 3 app screenshots (1- Main Screen, 2- Menu, 3- Languages) -->
-  <img width="260" alt="3 - Main Screen" src="https://github.com/user-attachments/assets/f76b069e-a928-424d-9da1-4398c0e3a0f6" />
-  <img width="260" alt="2 - Hamburger Menu" src="https://github.com/user-attachments/assets/b8e8b36c-c1fc-468f-8dc2-a122c8de313b" />
-  <img width="260" alt="1 - Language Submenu" src="https://github.com/user-attachments/assets/b61e449d-c3d5-495f-88cf-382e85bf0150" />
+  <img width="260" alt="3 - Main Screen" src="https://github.com/user-attachments/assets/a020eeed-3453-4ac3-8ca6-38e7ef575d45" />
+  <img width="260" alt="2 - Hamburger Menu" src="https://github.com/user-attachments/assets/26117b1a-3890-453f-88ec-1ab08b5e6199" />
+  <img width="260" alt="1 - Language Submenu" src="https://github.com/user-attachments/assets/f0aa4e9c-f6ba-480d-8a92-8c441e7ef264" />
 </p>
 
 ## About the App
@@ -92,9 +92,9 @@ SNR determines the **actual quality and stability** of your connection, making i
 
 <p align="center">
     <!-- Substitua os links abaixo pelos 3 screenshots do aplicativo (1- Tela Principal, 2- Menu, 3- Idiomas) -->
-  <img width="260" alt="3 - Tela Principal" src="https://github.com/user-attachments/assets/f76b069e-a928-424d-9da1-4398c0e3a0f6" />
-  <img width="260" alt="2 - Menu Hamburger" src="https://github.com/user-attachments/assets/b8e8b36c-c1fc-468f-8dc2-a122c8de313b" />
-  <img width="260" alt="1 - Submenu de Idiomas" src="https://github.com/user-attachments/assets/b61e449d-c3d5-495f-88cf-382e85bf0150" />
+  <img width="260" alt="3 - Tela Principal" src="https://github.com/user-attachments/assets/a020eeed-3453-4ac3-8ca6-38e7ef575d45" />
+  <img width="260" alt="2 - Menu Hamburger" src="https://github.com/user-attachments/assets/26117b1a-3890-453f-88ec-1ab08b5e6199" />
+  <img width="260" alt="1 - Submenu de Idiomas" src="https://github.com/user-attachments/assets/f0aa4e9c-f6ba-480d-8a92-8c441e7ef264" />
 </p>
 
 ## Sobre o Aplicativo
