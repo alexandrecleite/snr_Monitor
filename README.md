@@ -1,19 +1,17 @@
 <p align="center">
-  <a href="#english">English</a> • <a href="#portugues">Português</a>
+  <a href="#english-snr-wi-fi-monitor-android---root">English</a> • <a href="#português-snr-monitor-wi-fi-android---root">Português</a>
 </p>
 
 ---
 
-<a id="english"></a>
 <h1 align="center">[English] SNR Wi-Fi Monitor (Android - Root)</h1>
 
 <br>
 
 <p align="center">
-  <!-- Replace the links below with your 3 app screenshots (1- Main Screen, 2- Menu, 3- Languages) -->
-  <img width="260" alt="3 - Main Screen" src="https://github.com/user-attachments/assets/a020eeed-3453-4ac3-8ca6-38e7ef575d45" />
-  <img width="260" alt="2 - Hamburger Menu" src="https://github.com/user-attachments/assets/26117b1a-3890-453f-88ec-1ab08b5e6199" />
-  <img width="260" alt="1 - Language Submenu" src="https://github.com/user-attachments/assets/f0aa4e9c-f6ba-480d-8a92-8c441e7ef264" />
+  <img width="260" height="578" alt="3 - Main Screen" src="https://github.com/user-attachments/assets/a020eeed-3453-4ac3-8ca6-38e7ef575d45" />
+  <img width="260" height="578" alt="2 - Hamburger Menu" src="https://github.com/user-attachments/assets/26117b1a-3890-453f-88ec-1ab08b5e6199" />
+  <img width="260" height="578" alt="1 - Language Submenu" src="https://github.com/user-attachments/assets/f0aa4e9c-f6ba-480d-8a92-8c441e7ef264" />
 </p>
 
 ## About the App
@@ -47,7 +45,7 @@ The app requires **Root access** to query the wireless network driver directly v
 <h2 align="center">SNR</h2>
 
 <p align="center">
-  <img width="350" alt="SNR_Chart" src="https://github.com/user-attachments/assets/74a76820-62d8-49b7-8668-3701273dd48e" />
+  <img width="350" height="230" alt="SNR_Chart" src="https://github.com/user-attachments/assets/74a76820-62d8-49b7-8668-3701273dd48e" />
 </p>
 
 ## What is SNR?
@@ -87,16 +85,14 @@ SNR determines the **actual quality and stability** of your connection, making i
 
 ---
 
-<a id="portugues"></a>
 <h1 align="center">[Português] SNR Monitor Wi-Fi (Android - root)</h1>
 
 <br>
 
 <p align="center">
-    <!-- Substitua os links abaixo pelos 3 screenshots do aplicativo (1- Tela Principal, 2- Menu, 3- Idiomas) -->
-  <img width="260" alt="3 - Tela Principal" src="https://github.com/user-attachments/assets/a020eeed-3453-4ac3-8ca6-38e7ef575d45" />
-  <img width="260" alt="2 - Menu Hamburger" src="https://github.com/user-attachments/assets/26117b1a-3890-453f-88ec-1ab08b5e6199" />
-  <img width="260" alt="1 - Submenu de Idiomas" src="https://github.com/user-attachments/assets/f0aa4e9c-f6ba-480d-8a92-8c441e7ef264" />
+  <img width="260" height="578" alt="3 - Tela Principal" src="https://github.com/user-attachments/assets/a020eeed-3453-4ac3-8ca6-38e7ef575d45" />
+  <img width="260" height="578" alt="2 - Menu Hamburger" src="https://github.com/user-attachments/assets/26117b1a-3890-453f-88ec-1ab08b5e6199" />
+  <img width="260" height="578" alt="1 - Submenu de Idiomas" src="https://github.com/user-attachments/assets/f0aa4e9c-f6ba-480d-8a92-8c441e7ef264" />
 </p>
 
 ## Sobre o Aplicativo
@@ -130,7 +126,7 @@ O aplicativo requer **acesso Root** para consultar diretamente o driver da inter
 <h2 align="center">SNR</h2>
 
 <p align="center">
-  <img width="350" alt="Grafico_SNR" src="https://github.com/user-attachments/assets/74a76820-62d8-49b7-8668-3701273dd48e" />
+  <img width="350" height="230" alt="Grafico_SNR" src="https://github.com/user-attachments/assets/74a76820-62d8-49b7-8668-3701273dd48e" />
 </p>
 
 ## Mas afinal, o que é o SNR?
