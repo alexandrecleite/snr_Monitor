@@ -9,9 +9,9 @@
 <br>
 
 <p align="center">
-  <img width="260" height="578" alt="3 - Main Screen" src="https://github.com/user-attachments/assets/a020eeed-3453-4ac3-8ca6-38e7ef575d45" />
-  <img width="260" height="578" alt="2 - Hamburger Menu" src="https://github.com/user-attachments/assets/26117b1a-3890-453f-88ec-1ab08b5e6199" />
-  <img width="260" height="578" alt="1 - Language Submenu" src="https://github.com/user-attachments/assets/f0aa4e9c-f6ba-480d-8a92-8c441e7ef264" />
+  <img width="260" height="578" alt="3 - Main Screen" src="https://github.com/user-attachments/assets/8d328972-a51d-4f06-9b95-a1126700524d" />
+  <img width="260" height="578" alt="2 - Hamburger Menu" src="https://github.com/user-attachments/assets/dee7f411-4f2f-43a9-9ca3-4f4521ec7bef" />
+  <img width="260" height="578" alt="1 - Language Submenu" src="https://github.com/user-attachments/assets/01042951-83aa-4b23-9f93-900675565826" />
 </p>
 
 ## About the App
@@ -90,9 +90,9 @@ SNR determines the **actual quality and stability** of your connection, making i
 <br>
 
 <p align="center">
-  <img width="260" height="578" alt="3 - Tela Principal" src="https://github.com/user-attachments/assets/6c3c1869-5f98-4cc5-bcba-38c4033eed43" />
-  <img width="260" height="578" alt="2 - Menu Hamburger" src="https://github.com/user-attachments/assets/90157108-8d25-4524-af66-b68a6ade74ac" />
-  <img width="260" height="578" alt="1 - Submenu de Idiomas" src="https://github.com/user-attachments/assets/ee24f25b-c945-49b1-b575-bbb272a6ee23" />
+  <img width="260" height="578" alt="3 - Tela Principal" src="https://github.com/user-attachments/assets/54585e2e-f486-4622-849c-7b2651802623" />
+  <img width="260" height="578" alt="2 - Menu Hamburger" src="https://github.com/user-attachments/assets/ec12fe1f-019e-4c22-9e81-450351230a69" />
+  <img width="260" height="578" alt="1 - Submenu de Idiomas" src="https://github.com/user-attachments/assets/4873f5a4-3ef8-4ae2-99c2-634893b9f3d8" />
 </p>
 
 ## Sobre o Aplicativo
