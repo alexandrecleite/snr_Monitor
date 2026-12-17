@@ -83,6 +83,8 @@ SNR determines the **actual quality and stability** of your connection, making i
 2. Open **SNR Wi-Fi Monitor** and grant **Superuser (Root)** permission when prompted by Magisk / KernelSU (if denied, the app will display a Root requirement alert).
 3. Keep Wi-Fi connected to monitor the real-time chart, tap **`☰`** to configure interface, interval, alert threshold, or language, or use **SAVE CSV** to export logs to your `Download` folder.
 
+[↑ Back to top](#top)
+
 ---
 
 <a id="portugues"></a>
@@ -166,3 +168,5 @@ O SNR serve para determinar a **qualidade real e a estabilidade** da sua conexã
 1. Baixe o arquivo `.apk` na seção **Releases** deste repositório e instale no seu dispositivo Android.
 2. Abra o **Monitor SNR Wi-Fi** e conceda a permissão de **Superusuário (Root)** quando solicitada pelo Magisk / KernelSU (caso negada, o aplicativo exibirá um alerta solicitando a permissão).
 3. Mantenha o Wi-Fi conectado para acompanhar o gráfico em tempo real, toque no menu **`☰`** para configurar interface, intervalo, alerta ou idioma, ou utilize o botão **SALVAR CSV** para exportar os dados coletados para a pasta `Download`.
+
+[↑ Back to top](#top)
