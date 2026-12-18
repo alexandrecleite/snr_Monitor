@@ -1,3 +1,13 @@
+<div align="center">
+
+[![GitHub release (latest by date)](https://shields.io)](https://github.com)
+[![GitHub all releases](https://shields.io)](https://github.com)
+![Platform](https://shields.io)
+![Root Required](https://shields.io)
+![Languages](https://shields.io)
+
+</div>
+
 <p align="center">
   <a href="#english-snr-wi-fi-monitor-android---root">English</a> • <a href="#português-snr-monitor-wi-fi-android---root">Português</a>
 </p>
