@@ -5,6 +5,7 @@
 ![Platform](https://shields.io)
 ![Root Required](https://shields.io)
 ![Languages](https://shields.io)
+[![License](https://shields.io)](https://github.com)
 
 </div>
 
