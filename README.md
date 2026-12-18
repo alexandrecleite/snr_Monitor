@@ -1,11 +1,11 @@
 <div align="center">
 
-[![GitHub release (latest by date)](https://shields.io)](https://github.com)
-[![GitHub all releases](https://shields.io)](https://github.com)
-![Platform](https://shields.io)
-![Root Required](https://shields.io)
-![Languages](https://shields.io)
-[![License](https://shields.io)](https://github.com)
+[![GitHub release (latest by date)](https://img.shields.io/github/v/release/alexandrecleite/snr_Monitor?style=for-the-badge&color=blue)](https://github.com/alexandrecleite/snr_Monitor/releases/latest)
+[![GitHub all releases](https://img.shields.io/github/downloads/alexandrecleite/snr_Monitor/total?style=for-the-badge&color=brightgreen)](https://github.com/alexandrecleite/snr_Monitor/releases)
+![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![Root Required](https://img.shields.io/badge/Root-Required-red?style=for-the-badge&logo=magisk&logoColor=white)
+![Languages](https://img.shields.io/badge/Languages-6%20(PT%20|%20EN%20|%20ES%20|%20IT%20|%20FR%20|%20DE)-blueviolet?style=for-the-badge)
+[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg?style=for-the-badge)](https://github.com/alexandrecleite/snr_Monitor/blob/main/LICENSE)
 
 </div>
 
