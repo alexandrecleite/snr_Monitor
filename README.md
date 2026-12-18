@@ -45,7 +45,7 @@ The app requires **Root access** to query the wireless network driver directly v
 <h2 align="center">SNR</h2>
 
 <p align="center">
-  <img width="350" height="230" alt="SNR_Chart" src="https://github.com/user-attachments/assets/74a76820-62d8-49b7-8668-3701273dd48e" />
+  <img width="350" height="230" alt="SNR_Chart" src="https://github.com/user-attachments/assets/e461031f-c0d9-4ce0-a65d-94b2986f3f6f" />
 </p>
 
 ## What is SNR?
